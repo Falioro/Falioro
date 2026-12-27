@@ -26,20 +26,20 @@ Every published technical claim cites an exact **file offset** or **`.code`/RAM 
 ## Stack & Tools
 
 **Languages**
-![Python](https://img.shields.io/badge/Python_3.10%2B-3776AB?style=flat&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
-![ARM32](https://img.shields.io/badge/ARM32%20%2F%20ARMv6K-0091BD?style=flat&logo=arm&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/-C-A8B9CC?style=flat&logo=c&logoColor=black)
+![ARM32](https://img.shields.io/badge/ARM32-ARMv6K-0091BD?style=flat&logo=arm&logoColor=white)
 
 **Reverse Engineering**
-![Ghidra](https://img.shields.io/badge/Ghidra-E04E39?style=flat)
-![Rizin](https://img.shields.io/badge/Rizin-2D2D2D?style=flat)
-![Azahar + GDB](https://img.shields.io/badge/Azahar%20%2B%20GDB-4E9A06?style=flat)
+![Ghidra](https://img.shields.io/badge/-Ghidra-E04E39?style=flat)
+![Rizin](https://img.shields.io/badge/-Rizin-2D2D2D?style=flat)
+![Azahar + GDB](https://img.shields.io/badge/Azahar-GDB-4E9A06?style=flat)
 ![REA](https://img.shields.io/badge/REA-MCP-6E40C9?style=flat)
 
 **Formats & Ecosystem**
-![Nintendo 3DS](https://img.shields.io/badge/Nintendo%203DS-NCSD%20%2F%20NCCH%20%2F%20RomFS-E60012?style=flat)
-![Level-5](https://img.shields.io/badge/Level--5-ARC0%20%2F%20T2b%20%2F%20XQ32%20%2F%20XPCK-1F6FEB?style=flat)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-CI-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Nintendo 3DS](https://img.shields.io/badge/Nintendo_3DS-NCSD_%7C_NCCH_%7C_RomFS-E60012?style=flat)
+![Level-5](https://img.shields.io/badge/Level--5-ARC0_%7C_T2b_%7C_XQ32_%7C_XPCK-1F6FEB?style=flat)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI-2088FF?style=flat&logo=githubactions&logoColor=white)
 
 ---
 
