@@ -6,6 +6,7 @@
 
 > **Language:** English | [Français](#version-française)
 
+Hi, I am Falioro, an independent individual working on small personal projects like
 Reverse-engineering documentation, reproducible **Python 3.10+ (stdlib only)** tooling, and modding research focused on **Nintendo 3DS / Level-5** titles — plus reusable repository-hygiene automation.
 
 Every published technical claim cites an exact **file offset** or **`.code`/RAM address**. Anything unproven is marked `[to confirm]`.
