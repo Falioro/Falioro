@@ -19,7 +19,6 @@ Every published technical claim cites an exact **file offset** or **`.code`/RAM 
 | [**ykw1-re-data-map**](https://github.com/Falioro/ykw1-re-data-map) | Yo-kai Watch 1 (EU `CTR-P-AYWP`) | Containers, `ARC0`/`yw1_a.fa`, `.cfg.bin`, `XQ32`, save format, PRNGs, combat & stat formulas, RAM map, catalogs (22 doc pages) | ✅ Active |
 | [**ykw2-re-data-map**](https://github.com/Falioro/ykw2-re-data-map) | Yo-kai Watch 2: Psychic Specters (EU `CTR-P-BYSP`) | Technical data map (`.code` `0x761000` B), T2b tables, `XQ32`, save crypto, PRNGs, Crank-a-kai, combat/AI formulas, Blasters | ✅ Active |
 | [**ykw3-re-data-map**](https://github.com/Falioro/ykw3-re-data-map) | Yo-kai Watch 3 (EU `CTR-P-ALZP`) | Technical data map (`.code` `0x828000` B), `yw_a.fa`, `AES-128-CCM` save crypto, 3×3 battle grid, Busters T, catalogs | ✅ Active |
-| [**ykw-kaizo**](https://github.com/Falioro/ykw-kaizo) | YKW1 Modding / LayeredFS | Hardcore/Kaizo mod & constant-size patcher (`yw1_a.fa` + `exefs/code.ips`) with GUI & CLI, built on `ykw1-re-data-map` | ✅ v1.0 |
 | [**github-project-blueprint**](https://github.com/Falioro/github-project-blueprint) | Dev Tooling / Agent Skills | Portable `SKILL.md` to initialize, audit (`--doctor`), harden, and release GitHub repos across IDEs/agents | ✅ Active |
 
 ---
