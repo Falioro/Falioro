@@ -61,7 +61,7 @@ For questions, corrections, or technical discussion, please open an **Issue** or
 
 ### À propos
 
-Documentation de rétro-ingénierie, outils **Python 3.10+ (bibliothèque standard uniquement)** reproductibles et modding ciblant les jeux **Nintendo 3DS / Level-5** — ainsi que de l'outillage réutilisable pour structurer et maintenir des dépôts GitHub.
+Salut, je suis Falioro, une personne indépendante faisant des petit projet personelle comme de la Documentation de rétro-ingénierie, outils **Python 3.10+ (bibliothèque standard uniquement)** reproductibles et modding ciblant les jeux **Nintendo 3DS / Level-5** — ainsi que de l'outillage réutilisable pour structurer et maintenir des dépôts GitHub.
 
 Chaque affirmation technique publiée cite son **offset fichier** ou son **adresse `.code`/RAM** exacte. Tout ce qui n'est pas encore prouvé est marqué `[à confirmer]`.
 
