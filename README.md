@@ -6,8 +6,7 @@
 
 > **Language:** English | [Français](#version-française)
 
-Hi, I am Falioro, an independent individual working on small personal projects like
-Reverse-engineering documentation, reproducible **Python 3.10+ (stdlib only)** tooling, and modding research focused on **Nintendo 3DS / Level-5** titles — plus reusable repository-hygiene automation.
+Hi, I am Falioro, an independent individual working on small personal projects like reverse-engineering documentation, reproducible **Python 3.10+ (stdlib only)** tooling, and modding research focused on **Nintendo 3DS / Level-5** titles — plus reusable repository-hygiene automation.
 
 Every published technical claim cites an exact **file offset** or **`.code`/RAM address**. Anything unproven is marked `[to confirm]`.
 
@@ -61,7 +60,7 @@ For questions, corrections, or technical discussion, please open an **Issue** or
 
 ### À propos
 
-Salut, je suis Falioro, une personne indépendante faisant des petit projet personelle comme de la Documentation de rétro-ingénierie, outils **Python 3.10+ (bibliothèque standard uniquement)** reproductibles et modding ciblant les jeux **Nintendo 3DS / Level-5** — ainsi que de l'outillage réutilisable pour structurer et maintenir des dépôts GitHub.
+Salut, je suis Falioro, une personne indépendante faisant de petits projets personnels comme de la documentation de rétro-ingénierie, des outils **Python 3.10+ (bibliothèque standard uniquement)** reproductibles et du modding ciblant les jeux **Nintendo 3DS / Level-5** — ainsi que de l'outillage réutilisable pour structurer et maintenir des dépôts GitHub.
 
 Chaque affirmation technique publiée cite son **offset fichier** ou son **adresse `.code`/RAM** exacte. Tout ce qui n'est pas encore prouvé est marqué `[à confirmer]`.
 
