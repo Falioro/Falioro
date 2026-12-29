@@ -1,0 +1,75 @@
+name: Update Fleet Dashboard
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-dashboard:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Falioro profile
+        uses: actions/checkout@v4
+        with:
+          path: Falioro
+
+      - name: Checkout github-project-blueprint
+        uses: actions/checkout@v4
+        with:
+          repository: Falioro/github-project-blueprint
+          path: github-project-blueprint
+
+      - name: Checkout ykw1-re-data-map
+        uses: actions/checkout@v4
+        with:
+          repository: Falioro/ykw1-re-data-map
+          path: ykw-re-data-map
+
+      - name: Checkout ykw2-re-data-map
+        uses: actions/checkout@v4
+        with:
+          repository: Falioro/ykw2-re-data-map
+          path: Yo-kai-Watch-2-Psychic-Specters-data-map
+
+      - name: Checkout ykw3-re-data-map
+        uses: actions/checkout@v4
+        with:
+          repository: Falioro/ykw3-re-data-map
+          path: ykw3-re-data-map
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate bilingual fleet dashboard
+        run: |
+          python github-project-blueprint/tools/fleet.py dashboard \
+            --manifest Falioro/fleet.json \
+            --lang en \
+            --inject Falioro/README.md \
+            --write
+          python github-project-blueprint/tools/fleet.py dashboard \
+            --manifest Falioro/fleet.json \
+            --lang fr \
+            --start-marker "<!-- FLEET_FR:START -->" \
+            --end-marker "<!-- FLEET_FR:END -->" \
+            --inject Falioro/README.md \
+            --write
+
+      - name: Commit updated README if changed
+        working-directory: Falioro
+        run: |
+          if git diff --quiet README.md; then
+            echo "Dashboard already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: refresh auto-generated fleet dashboard"
+          git push

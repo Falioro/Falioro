@@ -1,0 +1,28 @@
+{
+  "repos": [
+    {
+      "name": "ykw1-re-data-map",
+      "path": "../ykw-re-data-map",
+      "url": "https://github.com/Falioro/ykw1-re-data-map",
+      "domain": "Yo-kai Watch 1 (3DS EU)"
+    },
+    {
+      "name": "ykw2-re-data-map",
+      "path": "../Yo-kai-Watch-2-Psychic-Specters-data-map",
+      "url": "https://github.com/Falioro/ykw2-re-data-map",
+      "domain": "Yo-kai Watch 2: Psychic Specters (3DS EU)"
+    },
+    {
+      "name": "ykw3-re-data-map",
+      "path": "../ykw3-re-data-map",
+      "url": "https://github.com/Falioro/ykw3-re-data-map",
+      "domain": "Yo-kai Watch 3 (3DS EU)"
+    },
+    {
+      "name": "github-project-blueprint",
+      "path": "../github-project-blueprint",
+      "url": "https://github.com/Falioro/github-project-blueprint",
+      "domain": "Dev Tooling / Agent Skill"
+    }
+  ]
+}
