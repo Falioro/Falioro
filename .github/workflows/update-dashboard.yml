@@ -13,36 +13,60 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Falioro profile
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           path: Falioro
 
       - name: Checkout github-project-blueprint
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: Falioro/github-project-blueprint
           path: github-project-blueprint
 
       - name: Checkout ykw1-re-data-map
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: Falioro/ykw1-re-data-map
-          path: ykw-re-data-map
+          path: ykw1-re-data-map
 
       - name: Checkout ykw2-re-data-map
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: Falioro/ykw2-re-data-map
-          path: Yo-kai-Watch-2-Psychic-Specters-data-map
+          path: ykw2-re-data-map
 
       - name: Checkout ykw3-re-data-map
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: Falioro/ykw3-re-data-map
           path: ykw3-re-data-map
 
+      - name: Checkout ykw-kaizo
+        uses: actions/checkout@v7
+        with:
+          repository: Falioro/ykw-kaizo
+          path: ykw-kaizo
+
+      - name: Checkout pkmn-y-re-data-map
+        uses: actions/checkout@v7
+        with:
+          repository: Falioro/pkmn-y-re-data-map
+          path: pkmn-y-re-data-map
+
+      - name: Checkout pkmn-as-re-data-map
+        uses: actions/checkout@v7
+        with:
+          repository: Falioro/pkmn-as-re-data-map
+          path: pkmn-as-re-data-map
+
+      - name: Checkout sm3dl-re-data-map
+        uses: actions/checkout@v7
+        with:
+          repository: Falioro/sm3dl-re-data-map
+          path: sm3dl-re-data-map
+
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 

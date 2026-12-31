@@ -6,7 +6,7 @@
 
 > **Language:** English | [Français](#version-française)
 
-Hi, I am Falioro, an independent individual working on small personal projects like reverse-engineering documentation, reproducible **Python 3.10+ (stdlib only)** tooling, and modding research focused on **Nintendo 3DS / Level-5** titles — plus reusable repository-hygiene automation.
+Hi, I am Falioro, an independent individual working on small personal projects like reverse-engineering documentation, reproducible **Python 3.10+ (stdlib only)** & **Rust** tooling, and modding research focused on **Nintendo 3DS** titles (Level-5, Game Freak, Nintendo) — plus reusable repository-hygiene automation and lightweight JS/UI plugins.
 
 Every published technical claim cites an exact **file offset** or **`.code`/RAM address**. Anything unproven is marked `[to confirm]`.
 
@@ -19,6 +19,11 @@ Every published technical claim cites an exact **file offset** or **`.code`/RAM 
 | [**ykw1-re-data-map**](https://github.com/Falioro/ykw1-re-data-map) | Yo-kai Watch 1 (EU `CTR-P-AYWP`) | Containers, `ARC0`/`yw1_a.fa`, `.cfg.bin`, `XQ32`, save format, PRNGs, combat & stat formulas, RAM map, catalogs (22 doc pages) | ✅ Active |
 | [**ykw2-re-data-map**](https://github.com/Falioro/ykw2-re-data-map) | Yo-kai Watch 2: Psychic Specters (EU `CTR-P-BYSP`) | Technical data map (`.code` `0x761000` B), T2b tables, `XQ32`, save crypto, PRNGs, Crank-a-kai, combat/AI formulas, Blasters | ✅ Active |
 | [**ykw3-re-data-map**](https://github.com/Falioro/ykw3-re-data-map) | Yo-kai Watch 3 (EU `CTR-P-ALZP`) | Technical data map (`.code` `0x828000` B), `yw_a.fa`, `AES-128-CCM` save crypto, 3×3 battle grid, Busters T, catalogs | ✅ Active |
+| [**ykw-kaizo**](https://github.com/Falioro/ykw-kaizo) | Yo-kai Watch 1 Mod (EU `CTR-P-AYWP`) | Kaizo / Hardcore difficulty mod & constant-size LayeredFS/`code.ips` patcher with CLI, GUI, `.ykwmod` packs & combat simulator | ✅ Active |
+| [**pkmn-y-re-data-map**](https://github.com/Falioro/pkmn-y-re-data-map) | Pokémon Y (EU `CTR-P-EK2A`) | Technical data map (`GARC`, `CRO`, `AMX`, `pk6`, `TinyMT32`) with stdlib Python tools & pure-Rust CLI mirror | ✅ Active |
+| [**pkmn-as-re-data-map**](https://github.com/Falioro/pkmn-as-re-data-map) | Pokémon Alpha Sapphire Rev 2 (EU `CTR-P-ECLA`) | Technical data map (`GARC`, `CRO`, `AMX`, `pk6`, `TinyMT32`) with stdlib Python tools & pure-Rust CLI mirror | ✅ Active |
+| [**sm3dl-re-data-map**](https://github.com/Falioro/sm3dl-re-data-map) | Super Mario 3D Land Rev 1 (EU `CTR-P-AREP`) | Reverse-engineering data map (`SARC`, `BYAML`, stages & assets) with stdlib Python tools | ✅ Active |
+| [**dsh-deepseek-chan**](https://github.com/Falioro/dsh-deepseek-chan) | DSH Plugin (JS / SVG) | Lightweight chibi whale-maid composer plugin whose mood reacts to the active session turn (zero dependencies) | ✅ Active |
 | [**github-project-blueprint**](https://github.com/Falioro/github-project-blueprint) | Dev Tooling / Agent Skills | Portable `SKILL.md` to initialize, audit (`--doctor`), harden, and release GitHub repos across IDEs/agents | ✅ Active |
 
 ### Live Ecosystem Progress
@@ -31,6 +36,10 @@ Every published technical claim cites an exact **file offset** or **`.code`/RAM 
 | [**ykw1-re-data-map**](https://github.com/Falioro/ykw1-re-data-map) | Yo-kai Watch 1 (3DS EU) | `v1.4.1` | `██████████` 100% (22/22) | 🟡 `26/1/0` | Python + Rust |
 | [**ykw2-re-data-map**](https://github.com/Falioro/ykw2-re-data-map) | Yo-kai Watch 2: Psychic Specters (3DS EU) | `v1.1.1` | `██████████` 100% (20/20) | ✅ `27/0/0` | Python + Rust |
 | [**ykw3-re-data-map**](https://github.com/Falioro/ykw3-re-data-map) | Yo-kai Watch 3 (3DS EU) | `v1.3.1` | `██████████` 100% (23/23) | ✅ `27/0/0` | Python + Rust |
+| [**ykw-kaizo**](https://github.com/Falioro/ykw-kaizo) | Yo-kai Watch 1 Kaizo Mod (3DS EU) | `v1.0.1` | — | ✅ `27/0/0` | Python |
+| [**pkmn-y-re-data-map**](https://github.com/Falioro/pkmn-y-re-data-map) | Pokémon Y (3DS EU) | `v1.1.0` | `███░░░░░░░` 31% (4/13) | 🟡 `26/1/0` | Python + Rust |
+| [**pkmn-as-re-data-map**](https://github.com/Falioro/pkmn-as-re-data-map) | Pokémon Alpha Sapphire Rev 2 (3DS EU) | `v1.1.0` | `███░░░░░░░` 31% (4/13) | 🟡 `26/1/0` | Python + Rust |
+| [**sm3dl-re-data-map**](https://github.com/Falioro/sm3dl-re-data-map) | Super Mario 3D Land Rev 1 (3DS EU) | `v0.2.0` | `██████░░░░` 58% (7/12) | 🟡 `26/1/0` | Python |
 | [**github-project-blueprint**](https://github.com/Falioro/github-project-blueprint) | Dev Tooling / Agent Skill | `v1.2.0` | `██████████` 100% (15/15) | ✅ `27/0/0` | Python |
 <!-- FLEET:END -->
 
@@ -73,7 +82,7 @@ For questions, corrections, or technical discussion, please open an **Issue** or
 
 ### À propos
 
-Salut, je suis Falioro, une personne indépendante faisant de petits projets personnels comme de la documentation de rétro-ingénierie, des outils **Python 3.10+ (bibliothèque standard uniquement)** reproductibles et du modding ciblant les jeux **Nintendo 3DS / Level-5** — ainsi que de l'outillage réutilisable pour structurer et maintenir des dépôts GitHub.
+Salut, je suis Falioro, une personne indépendante faisant de petits projets personnels comme de la documentation de rétro-ingénierie, des outils **Python 3.10+ (bibliothèque standard uniquement)** & **Rust** reproductibles et du modding ciblant les jeux **Nintendo 3DS** (Level-5, Game Freak, Nintendo) — ainsi que de l'outillage réutilisable pour structurer et maintenir des dépôts GitHub et des petits plugins JS/UI.
 
 Chaque affirmation technique publiée cite son **offset fichier** ou son **adresse `.code`/RAM** exacte. Tout ce qui n'est pas encore prouvé est marqué `[à confirmer]`.
 
@@ -84,6 +93,11 @@ Chaque affirmation technique publiée cite son **offset fichier** ou son **adres
 | [**ykw1-re-data-map**](https://github.com/Falioro/ykw1-re-data-map) | Yo-kai Watch 1 (EU `CTR-P-AYWP`) | Conteneurs, `ARC0`/`yw1_a.fa`, `.cfg.bin`, `XQ32`, sauvegarde, PRNGs, formules de combat/stats, carte RAM, catalogues (22 pages) | ✅ Actif |
 | [**ykw2-re-data-map**](https://github.com/Falioro/ykw2-re-data-map) | Yo-kai Watch 2 : Spectres Psychiques (EU `CTR-P-BYSP`) | Carte de données technique (`.code` `0x761000` o), tables T2b, `XQ32`, crypto sauvegarde, PRNGs, Bingo-kai, formules combat/IA, Blasters | ✅ Actif |
 | [**ykw3-re-data-map**](https://github.com/Falioro/ykw3-re-data-map) | Yo-kai Watch 3 (EU `CTR-P-ALZP`) | Carte de données technique (`.code` `0x828000` o), `yw_a.fa`, crypto sauvegarde `AES-128-CCM`, grille 3×3, Busters T, catalogues | ✅ Actif |
+| [**ykw-kaizo**](https://github.com/Falioro/ykw-kaizo) | Mod Yo-kai Watch 1 (EU `CTR-P-AYWP`) | Mod de difficulté Kaizo / Hardcore et patcher LayeredFS/`code.ips` à taille constante (CLI, GUI, `.ykwmod` & simulateur) | ✅ Actif |
+| [**pkmn-y-re-data-map**](https://github.com/Falioro/pkmn-y-re-data-map) | Pokémon Y (EU `CTR-P-EK2A`) | Carte de données technique (`GARC`, `CRO`, `AMX`, `pk6`, `TinyMT32`) avec outils Python stdlib et miroir CLI Rust pur | ✅ Actif |
+| [**pkmn-as-re-data-map**](https://github.com/Falioro/pkmn-as-re-data-map) | Pokémon Saphir Alpha Rev 2 (EU `CTR-P-ECLA`) | Carte de données technique (`GARC`, `CRO`, `AMX`, `pk6`, `TinyMT32`) avec outils Python stdlib et miroir CLI Rust pur | ✅ Actif |
+| [**sm3dl-re-data-map**](https://github.com/Falioro/sm3dl-re-data-map) | Super Mario 3D Land Rev 1 (EU `CTR-P-AREP`) | Carte de données technique (`SARC`, `BYAML`, stages & assets) avec outils Python stdlib | ✅ Actif |
+| [**dsh-deepseek-chan**](https://github.com/Falioro/dsh-deepseek-chan) | Plugin DSH (JS / SVG) | Plugin compagnon SVG léger sous le composer dont l'humeur suit le tour de session (zéro dépendance) | ✅ Actif |
 | [**github-project-blueprint**](https://github.com/Falioro/github-project-blueprint) | Outillage Dev / Agent Skills | `SKILL.md` portable pour initialiser, auditer (`--doctor`), durcir et publier des dépôts GitHub sur plusieurs IDE/agents | ✅ Actif |
 
 ### Progression en direct de l'écosystème
@@ -96,6 +110,10 @@ Chaque affirmation technique publiée cite son **offset fichier** ou son **adres
 | [**ykw1-re-data-map**](https://github.com/Falioro/ykw1-re-data-map) | Yo-kai Watch 1 (3DS EU) | `v1.4.1` | `██████████` 100% (22/22) | 🟡 `26/1/0` | Python + Rust |
 | [**ykw2-re-data-map**](https://github.com/Falioro/ykw2-re-data-map) | Yo-kai Watch 2: Psychic Specters (3DS EU) | `v1.1.1` | `██████████` 100% (20/20) | ✅ `27/0/0` | Python + Rust |
 | [**ykw3-re-data-map**](https://github.com/Falioro/ykw3-re-data-map) | Yo-kai Watch 3 (3DS EU) | `v1.3.1` | `██████████` 100% (23/23) | ✅ `27/0/0` | Python + Rust |
+| [**ykw-kaizo**](https://github.com/Falioro/ykw-kaizo) | Yo-kai Watch 1 Kaizo Mod (3DS EU) | `v1.0.1` | — | ✅ `27/0/0` | Python |
+| [**pkmn-y-re-data-map**](https://github.com/Falioro/pkmn-y-re-data-map) | Pokémon Y (3DS EU) | `v1.1.0` | `███░░░░░░░` 31% (4/13) | 🟡 `26/1/0` | Python + Rust |
+| [**pkmn-as-re-data-map**](https://github.com/Falioro/pkmn-as-re-data-map) | Pokémon Alpha Sapphire Rev 2 (3DS EU) | `v1.1.0` | `███░░░░░░░` 31% (4/13) | 🟡 `26/1/0` | Python + Rust |
+| [**sm3dl-re-data-map**](https://github.com/Falioro/sm3dl-re-data-map) | Super Mario 3D Land Rev 1 (3DS EU) | `v0.2.0` | `██████░░░░` 58% (7/12) | 🟡 `26/1/0` | Python |
 | [**github-project-blueprint**](https://github.com/Falioro/github-project-blueprint) | Dev Tooling / Agent Skill | `v1.2.0` | `██████████` 100% (15/15) | ✅ `27/0/0` | Python |
 <!-- FLEET_FR:END -->
 

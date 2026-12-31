@@ -2,13 +2,13 @@
   "repos": [
     {
       "name": "ykw1-re-data-map",
-      "path": "../ykw-re-data-map",
+      "path": "../ykw1-re-data-map",
       "url": "https://github.com/Falioro/ykw1-re-data-map",
       "domain": "Yo-kai Watch 1 (3DS EU)"
     },
     {
       "name": "ykw2-re-data-map",
-      "path": "../Yo-kai-Watch-2-Psychic-Specters-data-map",
+      "path": "../ykw2-re-data-map",
       "url": "https://github.com/Falioro/ykw2-re-data-map",
       "domain": "Yo-kai Watch 2: Psychic Specters (3DS EU)"
     },
@@ -17,6 +17,30 @@
       "path": "../ykw3-re-data-map",
       "url": "https://github.com/Falioro/ykw3-re-data-map",
       "domain": "Yo-kai Watch 3 (3DS EU)"
+    },
+    {
+      "name": "ykw-kaizo",
+      "path": "../ykw-kaizo",
+      "url": "https://github.com/Falioro/ykw-kaizo",
+      "domain": "Yo-kai Watch 1 Kaizo Mod (3DS EU)"
+    },
+    {
+      "name": "pkmn-y-re-data-map",
+      "path": "../pkmn-y-re-data-map",
+      "url": "https://github.com/Falioro/pkmn-y-re-data-map",
+      "domain": "Pokémon Y (3DS EU)"
+    },
+    {
+      "name": "pkmn-as-re-data-map",
+      "path": "../pkmn-as-re-data-map",
+      "url": "https://github.com/Falioro/pkmn-as-re-data-map",
+      "domain": "Pokémon Alpha Sapphire Rev 2 (3DS EU)"
+    },
+    {
+      "name": "sm3dl-re-data-map",
+      "path": "../sm3dl-re-data-map",
+      "url": "https://github.com/Falioro/sm3dl-re-data-map",
+      "domain": "Super Mario 3D Land Rev 1 (3DS EU)"
     },
     {
       "name": "github-project-blueprint",
